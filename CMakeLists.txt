@@ -23,5 +23,9 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
-ament_package()
+install(
+  DIRECTORY urdf meshes
+  DESTINATION share/${PROJECT_NAME}
+)
 
+ament_package()
